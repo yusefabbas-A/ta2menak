@@ -1,0 +1,20 @@
+{
+  "samples": [
+    {
+      "label": "Salary below cap",
+      "monthlySalary": 12000,
+      "hasVariableIncome": false
+    },
+    {
+      "label": "Salary above 2026 cap",
+      "monthlySalary": 20000,
+      "hasVariableIncome": false
+    },
+    {
+      "label": "Variable income with previous avg",
+      "monthlySalary": 15000,
+      "hasVariableIncome": true,
+      "prevYearAvgInsurance": 16000
+    }
+  ]
+}
